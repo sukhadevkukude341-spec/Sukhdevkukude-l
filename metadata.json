@@ -1,0 +1,6 @@
+{
+  "name": "माळी समाज सदस्य नोंदणी",
+  "description": "माळी समाज सदस्य नोंदणी आणि डिजिटल ओळखपत्र (ID Card) निर्मिती ॲप.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

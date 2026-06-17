@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">माळी समाज नोंदणी</string>
+    <string name="title_home">मुख्यपृष्ठ</string>
+    <string name="title_register">सदस्य नोंदणी</string>
+    <string name="title_id_card">डिजिटल ओळखपत्र</string>
+    <string name="title_admin_login">प्रशासक लॉगिन</string>
+    <string name="title_admin_dashboard">प्रशासक डॅशबोर्ड</string>
+    <string name="title_reports">अहवाल</string>
+</resources>
